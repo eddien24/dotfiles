@@ -2,7 +2,7 @@
   description = "System Configuration for NixOS laptop & WSL";
 
   inputs = {
-    nixpkgs.url = "nixpkgs/nixos-26.05";
+    nixpkgs.url = "nixpkgs/nixos-unstable";
     nixpkgs-zotero.url = "github:NixOS/nixpkgs/b2433d29596bc700a008ba0c70aa1659e7595b0c";
     home-manager = {
       url = "github:nix-community/home-manager";
