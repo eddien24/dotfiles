@@ -16,6 +16,7 @@
       enable = true;
       enableNushellIntegration = false;
     };
+    opencode.enable = true; 
     ripgrep.enable = true;
     zoxide.enable = true;
   };
