@@ -13,5 +13,6 @@
     vscode
     zotero
     foot
+    kdePackages.bluedevil
   ];
 }
